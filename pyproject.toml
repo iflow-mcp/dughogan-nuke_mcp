@@ -1,0 +1,19 @@
+[project]
+name = "iflow-mcp_dughogan-nuke_mcp"
+version = "0.1.0"
+description = "A bridge between The Foundry's Nuke and AI systems using the Model Context Protocol (MCP)"
+readme = "readme.md"
+requires-python = ">=3.7"
+dependencies = [
+    "fastmcp>=0.1.0",
+]
+
+[project.scripts]
+nuke-mcp = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
